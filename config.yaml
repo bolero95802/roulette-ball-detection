@@ -1,0 +1,22 @@
+camera:
+  fps: 120
+  resolution: 
+    width: 1920
+    height: 1080
+  color_mode: grayscale
+
+model:
+  confidence_threshold: 0.6
+
+detection:
+  parameters: 
+    - parameter1: value1
+    - parameter2: value2
+
+ui:
+  theme: dark
+  display_fps: true
+
+session:
+  timeout: 30
+  auto_save: true
